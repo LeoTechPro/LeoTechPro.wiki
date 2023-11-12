@@ -1,5 +1,7 @@
 Избранные ссылки
 
 Книги:
-https://t.me/programming_books_it - Books Книги Программиста
-https://t.me/It_Books_Library - Архив | IT Библиотека
+
+[TG: Архив | IT Библиотека](https://t.me/It_Books_Library)
+
+[TG: Books Книги Программиста](https://t.me/programming_books_it)
